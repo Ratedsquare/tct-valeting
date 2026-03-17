@@ -726,7 +726,6 @@ section {
   text-transform: uppercase;
 }
 
-.about-content {}
 
 .about-body {
   font-size: 16px;
@@ -1273,6 +1272,8 @@ section {
 .contact-item-val {
   font-size: 16px;
   font-weight: 500;
+  color: var(--white);
+  text-decoration: none;
 }
 
 .contact-actions {
@@ -1292,10 +1293,12 @@ section {
 footer {
   background: var(--charcoal);
   border-top: 1px solid var(--border);
-  padding: 48px 60px;
+  padding: 80px 24px;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
+  gap: 32px;
+  text-align: center;
 }
 
 .footer-logo {
@@ -1314,9 +1317,35 @@ footer {
   letter-spacing: 1px;
 }
 
+.footer-socials {
+  display: flex;
+  gap: 24px;
+  margin: 8px 0;
+}
+
+.social-icon {
+  color: var(--muted);
+  transition: var(--transition-smooth);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.social-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.social-icon:hover {
+  color: var(--gold);
+  transform: translateY(-3px);
+}
+
 .footer-links {
   display: flex;
-  gap: 28px;
+  gap: 32px;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 
 .footer-links a {
@@ -1410,10 +1439,8 @@ footer {
   }
 
   footer {
-    flex-direction: column;
     gap: 24px;
-    text-align: center;
-    padding: 40px 24px;
+    padding: 60px 24px;
   }
 
   .footer-links {
